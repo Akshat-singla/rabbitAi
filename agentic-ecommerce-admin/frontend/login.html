@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign in — PACE Admin</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="login-page">
+    <main class="login-layout">
+      <section class="login-story" aria-label="PACE brand">
+        <div class="login-brand">PACE<span>.</span></div>
+        <div class="login-story-copy">
+          <p class="login-kicker">MOVE WITH PURPOSE</p>
+          <h1>Built for<br>what’s next.</h1>
+          <p>One place to keep your products, inventory, and team moving.</p>
+        </div>
+        <div class="login-story-footer">PACE SPORTSWEAR · ADMIN PORTAL</div>
+      </section>
+
+      <section class="login-content" aria-labelledby="login-title">
+        <div class="login-card">
+          <div class="login-card-brand">PACE<span>.</span></div>
+          <p class="login-kicker">ADMIN WORKSPACE</p>
+          <h2 id="login-title">Welcome back</h2>
+          <p class="login-description">Sign in to manage your store.</p>
+
+          <form class="login-fields" id="login-form">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="text" placeholder="you@yourbrand.com" autocomplete="username">
+
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password">
+
+            <div class="login-options">
+              <span class="remember-option"><span class="checkbox-look"></span> Remember me</span>
+              <span class="forgot-password">Forgot password?</span>
+            </div>
+
+            <button class="login-submit" type="submit">Sign in</button>
+          </form>
+          <p class="login-notice">Static demo: any values will open the dashboard.</p>
+        </div>
+        <div class="login-bottom-note">© 2024 PACE · ALL RIGHTS RESERVED</div>
+      </section>
+    </main>
+    <script src="app.js" defer></script>
+  </body>
+</html>

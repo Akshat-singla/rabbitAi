@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PACE — Admin Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="admin-shell">
+      <aside class="sidebar">
+        <div class="brand-lockup">
+          <div class="brand-name">PACE</div>
+          <div class="brand-caption">SPORTSWEAR · ADMIN</div>
+        </div>
+
+        <nav class="side-navigation" aria-label="Main navigation">
+          <div class="navigation-label">WORKSPACE</div>
+          <ul>
+            <li class="navigation-item navigation-item-active">Overview</li>
+            <li class="navigation-item">Inventory</li>
+            <li class="navigation-item">Products</li>
+            <li class="navigation-item">Orders</li>
+            <li class="navigation-item">Customers</li>
+          </ul>
+
+          <div class="navigation-label">MANAGE</div>
+          <ul>
+            <li class="navigation-item">Reports</li>
+            <li class="navigation-item">Settings</li>
+          </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="user-avatar">AS</div>
+          <div>
+            <div class="user-name">Alex Smith</div>
+            <div class="user-role">Store administrator</div>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div class="breadcrumb">Workspace <span>/</span> Overview</div>
+          <div class="store-status"><span class="status-dot"></span> Store is live</div>
+        </header>
+
+        <section class="page-heading" aria-labelledby="page-title">
+          <div>
+            <p class="eyebrow">MONDAY, MAY 20, 2024</p>
+            <h1 id="page-title">Good morning, Alex.</h1>
+            <p class="page-subtitle">Here’s what’s happening with your store today.</p>
+          </div>
+          <div class="heading-note">SPRING / SUMMER 24</div>
+        </section>
+
+        <section class="metrics-grid" aria-label="Store performance">
+          <article class="metric-card">
+            <div class="metric-label">NET SALES</div>
+            <div class="metric-value">$24,680</div>
+            <div class="metric-comparison">↑ 12.8% <span>vs. last week</span></div>
+          </article>
+          <article class="metric-card">
+            <div class="metric-label">ORDERS</div>
+            <div class="metric-value">384</div>
+            <div class="metric-comparison">↑ 8.2% <span>vs. last week</span></div>
+          </article>
+          <article class="metric-card">
+            <div class="metric-label">UNITS IN STOCK</div>
+            <div class="metric-value">2,416</div>
+            <div class="metric-comparison">Across 48 products</div>
+          </article>
+          <article class="metric-card metric-card-alert">
+            <div class="metric-label">LOW STOCK</div>
+            <div class="metric-value">06</div>
+            <div class="metric-comparison">Products need attention</div>
+          </article>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="panel inventory-panel">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">STOCK MANAGEMENT</p>
+                <h2>Inventory overview</h2>
+              </div>
+              <div class="text-action">View all inventory <span>↗</span></div>
+            </div>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">PRODUCT</th>
+                    <th scope="col">SKU</th>
+                    <th scope="col">AVAILABLE</th>
+                    <th scope="col">STATUS</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <div class="product-cell">
+                        <div class="product-swatch swatch-black"></div>
+                        <div><strong>Everyday Runner</strong><span>Black / White · US 10</span></div>
+                      </div>
+                    </td>
+                    <td>PC-RUN-001</td>
+                    <td>124 units</td>
+                    <td><span class="stock-status status-in-stock">In stock</span></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="product-cell">
+                        <div class="product-swatch swatch-sand"></div>
+                        <div><strong>Studio Form Legging</strong><span>Stone · Size M</span></div>
+                      </div>
+                    </td>
+                    <td>PC-STU-014</td>
+                    <td>08 units</td>
+                    <td><span class="stock-status status-low-stock">Low stock</span></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="product-cell">
+                        <div class="product-swatch swatch-blue"></div>
+                        <div><strong>Tempo Training Tee</strong><span>Deep Blue · Size L</span></div>
+                      </div>
+                    </td>
+                    <td>PC-TEM-022</td>
+                    <td>62 units</td>
+                    <td><span class="stock-status status-in-stock">In stock</span></td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="product-cell">
+                        <div class="product-swatch swatch-green"></div>
+                        <div><strong>Trail Utility Short</strong><span>Olive · Size M</span></div>
+                      </div>
+                    </td>
+                    <td>PC-TRL-008</td>
+                    <td>03 units</td>
+                    <td><span class="stock-status status-low-stock">Low stock</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="table-footnote">Showing 4 of 48 products</div>
+          </article>
+
+          <aside class="right-column">
+            <article class="panel attention-panel">
+              <div class="panel-header">
+                <div>
+                  <p class="eyebrow">ACTION REQUIRED</p>
+                  <h2>Low stock</h2>
+                </div>
+                <div class="attention-count">06</div>
+              </div>
+              <p class="panel-copy">These products are running low and may need a restock.</p>
+              <div class="attention-product">
+                <div class="product-swatch swatch-sand"></div>
+                <div class="attention-product-info"><strong>Studio Form Legging</strong><span>8 units left</span></div>
+                <span class="attention-arrow">↗</span>
+              </div>
+              <div class="attention-product">
+                <div class="product-swatch swatch-green"></div>
+                <div class="attention-product-info"><strong>Trail Utility Short</strong><span>3 units left</span></div>
+                <span class="attention-arrow">↗</span>
+              </div>
+              <div class="attention-product">
+                <div class="product-swatch swatch-red"></div>
+                <div class="attention-product-info"><strong>Motion Sports Bra</strong><span>5 units left</span></div>
+                <span class="attention-arrow">↗</span>
+              </div>
+              <div class="text-action attention-link">View all 6 products <span>↗</span></div>
+            </article>
+
+            <article class="panel activity-panel">
+              <div class="panel-header">
+                <div>
+                  <p class="eyebrow">LATEST UPDATES</p>
+                  <h2>Recent activity</h2>
+                </div>
+              </div>
+              <div class="activity-item">
+                <div class="activity-marker activity-marker-dark"></div>
+                <div><strong>Inventory updated</strong><span>Everyday Runner · +24 units</span><time>10:42 AM</time></div>
+              </div>
+              <div class="activity-item">
+                <div class="activity-marker activity-marker-light"></div>
+                <div><strong>New order received</strong><span>Order #PC-2841 · $128.00</span><time>10:18 AM</time></div>
+              </div>
+              <div class="activity-item">
+                <div class="activity-marker activity-marker-mid"></div>
+                <div><strong>Product added</strong><span>Tempo Training Tee</span><time>Yesterday</time></div>
+              </div>
+            </article>
+          </aside>
+        </section>
+
+        <footer class="page-footer">
+          <span>PACE COMMERCE ADMIN</span>
+          <span>INVENTORY SNAPSHOT · MAY 20, 2024</span>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>

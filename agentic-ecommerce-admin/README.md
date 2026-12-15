@@ -1,15 +1,18 @@
 # Agentic E-Commerce Admin & Inventory Management System
 
-A prompt-ready, agent-ready administration and inventory scaffold for a direct-to-consumer (D2C) brand. The planned system brings product and stock management, natural-language CRUD and dashboards, agent-friendly JSON endpoints, role-based access control (RBAC), and an MCP-connected inventory tool surface together. This repository currently contains the project structure and documentation entry points only; application source files are empty placeholders.
+A prompt-ready, agent-ready administration and inventory scaffold for a direct-to-consumer (D2C) brand. The planned system brings product and stock management, natural-language CRUD and dashboards, agent-friendly JSON endpoints, role-based access control (RBAC), and an MCP-connected inventory tool surface together. The current frontend includes a static sign-in screen and admin dashboard; authentication, live data, backend APIs, and MCP tools are not implemented.
 
 ## Project structure
 
 ```text
 agentic-ecommerce-admin/
+├── index.html                     # Root entry point; opens the sign-in screen
 ├── frontend/
-│   ├── index.html                 # Admin UI entry point (placeholder)
-│   ├── styles.css                 # Admin UI styles (placeholder)
-│   └── app.js                     # Browser application (placeholder)
+│   ├── index.html                 # Sign-in entry redirect
+│   ├── login.html                 # Static sign-in screen
+│   ├── dashboard.html             # Static admin dashboard
+│   ├── styles.css                 # Admin and sign-in styles
+│   └── app.js                     # Demo sign-in navigation
 ├── backend/
 │   ├── server.js                  # Node.js / Express entry point (placeholder)
 │   ├── routes/
@@ -42,13 +45,13 @@ agentic-ecommerce-admin/
 
 ## Key features planned
 
-- **Base Admin:** D2C catalog and inventory administration scaffold.
+- **Base Admin:** static D2C admin dashboard with sample sales and inventory display.
 - **Prompt CRUD and dashboards:** a natural-language-ready foundation for product operations and dashboard queries.
 - **Agent JSON serving:** dedicated routes intended to return structured inventory and dashboard data to agents.
 - **MCP Server:** an MCP-connected inventory tool surface for compatible clients.
 - **RBAC:** middleware placeholder for role-based authorization of admin and inventory operations.
 
-These are planned capabilities, not implemented behavior in the current placeholder-only scaffold.
+Prompt CRUD, live data, agent endpoints, MCP tools, and RBAC are planned capabilities and are not implemented. The sign-in screen is a visual demo: submitting any values opens the static dashboard; it does not authenticate users.
 
 ## Tech stack
 
@@ -65,12 +68,10 @@ These are planned capabilities, not implemented behavior in the current placehol
    cd agentic-ecommerce-admin
    ```
 
-2. Ensure Node.js and npm are installed. When backend implementation and its package manifest are added, install the declared dependencies with `npm install`.
-3. Copy `.env.example` to `.env` and fill in the required local values once the application defines them. Do not commit credentials.
-4. Start the backend using the project's documented start command after the Express server is implemented.
-5. Open `frontend/index.html` in a browser after the UI is implemented.
+2. Open the root `index.html` in a browser, or serve the project folder with a static-file server.
+3. Enter any values on the sign-in screen and select **Sign in** to open the dashboard.
 
-There is currently no package manifest, runtime implementation, or test suite, so the scaffold is not runnable yet.
+The frontend demo is static. There is no package manifest or implemented backend server yet, so Node.js/Express APIs and persistent authentication are unavailable.
 
 ## Test credentials
 
