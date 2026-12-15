@@ -6,13 +6,13 @@ A prompt-ready, agent-ready administration and inventory scaffold for a direct-t
 
 ```text
 agentic-ecommerce-admin/
-├── index.html                     # Root entry point; opens the sign-in screen
+├── index.html                     # Landing page linking to Login and Admin pages
 ├── frontend/
-│   ├── index.html                 # Sign-in entry redirect
+│   ├── index.html                 # Static landing page
 │   ├── login.html                 # Static sign-in screen
 │   ├── dashboard.html             # Static admin dashboard
 │   ├── styles.css                 # Admin and sign-in styles
-│   └── app.js                     # Demo sign-in navigation
+│   └── app.js                     # Browser application placeholder
 ├── backend/
 │   ├── server.js                  # Node.js / Express entry point (placeholder)
 │   ├── routes/
@@ -51,7 +51,7 @@ agentic-ecommerce-admin/
 - **MCP Server:** an MCP-connected inventory tool surface for compatible clients.
 - **RBAC:** middleware placeholder for role-based authorization of admin and inventory operations.
 
-Prompt CRUD, live data, agent endpoints, MCP tools, and RBAC are planned capabilities and are not implemented. The sign-in screen is a visual demo: submitting any values opens the static dashboard; it does not authenticate users.
+Prompt CRUD, live data, agent endpoints, MCP tools, and RBAC are planned capabilities and are not implemented. The landing-page links open static Login and Admin pages; the sign-in screen does not authenticate.
 
 ## Tech stack
 
@@ -69,7 +69,7 @@ Prompt CRUD, live data, agent endpoints, MCP tools, and RBAC are planned capabil
    ```
 
 2. Open the root `index.html` in a browser, or serve the project folder with a static-file server.
-3. Enter any values on the sign-in screen and select **Sign in** to open the dashboard.
+3. Select **Login** or **Admin** on the landing page to open the corresponding static page. The sign-in screen does not authenticate.
 
 The frontend demo is static. There is no package manifest or implemented backend server yet, so Node.js/Express APIs and persistent authentication are unavailable.
 

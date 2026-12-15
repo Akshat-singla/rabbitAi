@@ -759,3 +759,47 @@ td:first-child {
     margin-top: 0;
   }
 }
+
+.launch-page {
+  display: grid;
+  min-height: 100vh;
+  place-content: center;
+  gap: 30px;
+  background: #f5f5f3;
+  text-align: center;
+}
+
+.launch-brand {
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.launch-brand span {
+  color: #888;
+}
+
+.launch-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.launch-button {
+  display: grid;
+  min-width: 125px;
+  padding: 13px 22px;
+  border: 1px solid #171717;
+  border-radius: 4px;
+  background: #171717;
+  color: #fff;
+  text-decoration: none;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.launch-button + .launch-button {
+  background: #fff;
+  color: #171717;
+}
